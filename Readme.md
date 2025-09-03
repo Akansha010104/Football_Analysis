@@ -47,7 +47,7 @@ The following modules are used in this project:
 - **Clone the Repository:**
 
 ```bash
-git clone https://github.com/void-sarthak/Football-Analysis.git
+git clone https://github.com/void-akansha/Football-Analysis.git
 cd football-analysis
 ```
 
